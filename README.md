@@ -1,8 +1,8 @@
 # Hearth & Ledger — Household Budget Site
 
 [![make.fun](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![make.fun rank](https://make.fun/badge/smakmostacker-coder/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![make.fun reward](https://make.fun/badge/smakmostacker-coder/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun rank](https://make.fun/badge/best-household-budget-site-20261126-1457/smakmostacker-coder/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun reward](https://make.fun/badge/best-household-budget-site-20261126-1457/smakmostacker-coder/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 A household budget site that runs entirely offline in the browser — no
 account, no upload, no tracking. Built as an entry for the make.fun bounty
